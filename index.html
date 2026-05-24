@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Titan Forge | Elite Fitness</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
+
+  <!-- Lenis -->
+  <script src="https://unpkg.com/@studio-freight/lenis@1.0.42/bundled/lenis.min.js"></script>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- SCROLL PROGRESS -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- AMBIENT GLOW -->
+  <div class="ambient-glow" id="ambientGlow"></div>
+
+  <!-- NOISE OVERLAY -->
+  <div class="noise-overlay"></div>
+
+  <!-- LOADER -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">TITAN FORGE</div>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="logo">TITAN<span>FORGE</span></a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#programs" class="nav-link">Programs</a></li>
+          <li><a href="#trainers" class="nav-link">Trainers</a></li>
+          <li><a href="#membership" class="nav-link">Membership</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+      <a href="#membership" class="join-btn">Join Now</a>
+    </div>
+  </header>
+
+  <!-- MOBILE MENU TOGGLE -->
+  <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </button>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="mobile-menu-bg"></div>
+    <nav class="mobile-nav">
+      <a href="#home" class="mob-link">Home</a>
+      <a href="#programs" class="mob-link">Programs</a>
+      <a href="#trainers" class="mob-link">Trainers</a>
+      <a href="#membership" class="mob-link">Membership</a>
+      <a href="#contact" class="mob-link">Contact</a>
+      <a href="#membership" class="mob-join-btn">Join Now</a>
+    </nav>
+  </div>
+
+  <!-- ===================== HERO ===================== -->
+  <section id="home" class="hero">
+    <video class="hero-video" autoplay muted loop playsinline poster="images/hero.jpg">
+      <source src="videos/gym.mp4" type="video/mp4">
+    </video>
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+      <p class="eyebrow reveal-up" style="--d:0.1s">ELEVATE YOUR PHYSIQUE</p>
+      <h1 class="hero-heading reveal-up" style="--d:0.25s">
+        BUILT<br>THROUGH<br><em>DISCIPLINE.</em>
+      </h1>
+      <p class="hero-desc reveal-up" style="--d:0.4s">
+        Elite training environment focused on strength,<br>
+        aesthetics, and peak performance.
+      </p>
+      <div class="hero-actions reveal-up" style="--d:0.55s">
+        <a href="#membership" class="btn-primary">Start Membership</a>
+        <a href="#transformations" class="btn-ghost">
+          <span class="btn-play"><i class="fa-solid fa-play"></i></span>
+          Watch Transformations
+        </a>
+      </div>
+      <div class="stats reveal-up" style="--d:0.7s">
+        <div class="stat">
+          <strong class="counter" data-target="2500">0</strong>
+          <span>Members</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <strong>4.9<em>★</em></strong>
+          <span>Rating</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <strong class="counter" data-target="7">0</strong>
+          <span>Years</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===================== PROGRAMS ===================== -->
+  <section id="programs" class="programs section">
+    <div class="container">
+      <div class="section-label reveal-up">TRAIN WITH PURPOSE</div>
+      <h2 class="section-title reveal-up" style="--d:0.1s">ELITE TRAINING<br><em>PROGRAMS.</em></h2>
+      <div class="program-grid">
+
+        <div class="program-card reveal-up" style="--d:0.15s">
+          <div class="program-img-wrap">
+            <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?q=80&w=1974&auto=format&fit=crop" alt="Strength Training" loading="lazy">
+          </div>
+          <div class="program-body">
+            <span class="program-tag">01</span>
+            <h3>Strength Training</h3>
+            <p>Build raw power, muscle mass, and athletic performance through progressive overload.</p>
+            <a href="#membership" class="program-link">Explore <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="program-card reveal-up" style="--d:0.25s">
+          <div class="program-img-wrap">
+            <img src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?q=80&w=1974&auto=format&fit=crop" alt="Fat Loss" loading="lazy">
+          </div>
+          <div class="program-body">
+            <span class="program-tag">02</span>
+            <h3>Fat Loss</h3>
+            <p>Burn fat efficiently with structured high-intensity workouts built around your goals.</p>
+            <a href="#membership" class="program-link">Explore <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="program-card reveal-up" style="--d:0.35s">
+          <div class="program-img-wrap">
+            <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=1974&auto=format&fit=crop" alt="Personal Coaching" loading="lazy">
+          </div>
+          <div class="program-body">
+            <span class="program-tag">03</span>
+            <h3>Personal Coaching</h3>
+            <p>One-on-one expert coaching tailored precisely to your physique goals.</p>
+            <a href="#membership" class="program-link">Explore <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TRANSFORMATIONS ===================== -->
+  <section id="transformations" class="transformations section">
+    <div class="container transform-layout">
+
+      <div class="transform-left reveal-left">
+        <div class="section-label">REAL RESULTS</div>
+        <h2 class="section-title">TRANSFORM<br>YOUR BODY<br><em>& MIND.</em></h2>
+        <p class="body-text">
+          Every physique tells a story of discipline, consistency, and hard work.
+          Join an environment built to push you beyond every limit you thought you had.
+        </p>
+        <div class="transform-stats">
+          <div class="t-stat">
+            <strong class="counter" data-target="1200">0</strong>
+            <span>Transformations</span>
+          </div>
+          <div class="t-stat">
+            <strong class="counter-pct" data-target="98">0</strong>
+            <span>Satisfaction Rate</span>
+          </div>
+        </div>
+        <a href="#membership" class="btn-primary">Start Your Journey</a>
+      </div>
+
+      <div class="transform-right reveal-right">
+        <div class="img-stack">
+          <div class="img-main parallax" data-speed="0.12">
+            <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?q=80&w=1974&auto=format&fit=crop" alt="" loading="lazy">
+          </div>
+          <div class="img-side-group">
+            <div class="img-side parallax" data-speed="0.08">
+              <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=1974&auto=format&fit=crop" alt="" loading="lazy">
+            </div>
+            <div class="img-side parallax" data-speed="0.08">
+              <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?q=80&w=1974&auto=format&fit=crop" alt="" loading="lazy">
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================== TRAINERS ===================== -->
+  <section id="trainers" class="trainers section">
+    <div class="container">
+      <div class="section-header-center">
+        <div class="section-label reveal-up">ELITE COACHES</div>
+        <h2 class="section-title reveal-up" style="--d:0.1s">MEET OUR<br><em>TRAINERS.</em></h2>
+      </div>
+      <div class="trainer-grid">
+
+        <div class="trainer-card reveal-up" style="--d:0.1s">
+          <div class="trainer-img">
+            <img src="https://images.unsplash.com/photo-1567013127542-490d757e51fc?q=80&w=1974&auto=format&fit=crop" alt="Daniel Carter" loading="lazy">
+            <div class="trainer-img-overlay"></div>
+          </div>
+          <div class="trainer-body">
+            <h3>Daniel Carter</h3>
+            <p class="trainer-role">Strength Coach</p>
+            <p class="trainer-bio">Specializing in hypertrophy, powerlifting, and athletic conditioning.</p>
+          </div>
+        </div>
+
+        <div class="trainer-card reveal-up" style="--d:0.2s">
+          <div class="trainer-img">
+            <img src="https://images.unsplash.com/photo-1549476464-37392f717541?q=80&w=1974&auto=format&fit=crop" alt="Olivia Stone" loading="lazy">
+            <div class="trainer-img-overlay"></div>
+          </div>
+          <div class="trainer-body">
+            <h3>Olivia Stone</h3>
+            <p class="trainer-role">Fat Loss Expert</p>
+            <p class="trainer-bio">Helping members transform through structured nutrition and intense training.</p>
+          </div>
+        </div>
+
+        <div class="trainer-card reveal-up" style="--d:0.3s">
+          <div class="trainer-img">
+            <img src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?q=80&w=1974&auto=format&fit=crop" alt="Michael Hayes" loading="lazy">
+            <div class="trainer-img-overlay"></div>
+          </div>
+          <div class="trainer-body">
+            <h3>Michael Hayes</h3>
+            <p class="trainer-role">Personal Trainer</p>
+            <p class="trainer-bio">Focused on functional training, mobility, and body recomposition.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== MEMBERSHIP ===================== -->
+  <section id="membership" class="membership section">
+    <div class="container">
+      <div class="section-header-center">
+        <div class="section-label reveal-up">MEMBERSHIP PLANS</div>
+        <h2 class="section-title reveal-up" style="--d:0.1s">CHOOSE YOUR<br><em>MEMBERSHIP.</em></h2>
+      </div>
+      <div class="pricing-grid">
+
+        <div class="price-card reveal-up" style="--d:0.1s">
+          <div class="price-tier">Monthly</div>
+          <div class="price-amount">₹1,499</div>
+          <div class="price-period">per month</div>
+          <ul class="price-features">
+            <li><i class="fa-solid fa-check"></i> Unlimited Gym Access</li>
+            <li><i class="fa-solid fa-check"></i> Free Fitness Assessment</li>
+            <li><i class="fa-solid fa-check"></i> Locker Facility</li>
+            <li><i class="fa-solid fa-check"></i> Cardio Zone Access</li>
+          </ul>
+          <a href="#contact" class="btn-outline">Get Started</a>
+        </div>
+
+        <div class="price-card featured reveal-up" style="--d:0.2s">
+          <div class="featured-badge">MOST POPULAR</div>
+          <div class="price-tier">Quarterly</div>
+          <div class="price-amount">₹3,999</div>
+          <div class="price-period">per 3 months</div>
+          <ul class="price-features">
+            <li><i class="fa-solid fa-check"></i> Unlimited Gym Access</li>
+            <li><i class="fa-solid fa-check"></i> Personal Training Session</li>
+            <li><i class="fa-solid fa-check"></i> Nutrition Guidance</li>
+            <li><i class="fa-solid fa-check"></i> Priority Support</li>
+          </ul>
+          <a href="#contact" class="btn-primary">Join Now</a>
+        </div>
+
+        <div class="price-card reveal-up" style="--d:0.3s">
+          <div class="price-tier">Annual</div>
+          <div class="price-amount">₹12,999</div>
+          <div class="price-period">per year</div>
+          <ul class="price-features">
+            <li><i class="fa-solid fa-check"></i> 24/7 Premium Access</li>
+            <li><i class="fa-solid fa-check"></i> Custom Workout Plan</li>
+            <li><i class="fa-solid fa-check"></i> Body Composition Tracking</li>
+            <li><i class="fa-solid fa-check"></i> VIP Member Benefits</li>
+          </ul>
+          <a href="#contact" class="btn-outline">Become Elite</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TESTIMONIALS ===================== -->
+  <section id="testimonials" class="testimonials section">
+    <div class="container">
+      <div class="section-header-center">
+        <div class="section-label reveal-up">MEMBER EXPERIENCES</div>
+        <h2 class="section-title reveal-up" style="--d:0.1s">WHAT MEMBERS<br><em>ARE SAYING.</em></h2>
+      </div>
+      <div class="testimonial-grid">
+
+        <div class="testimonial-card reveal-up" style="--d:0.1s">
+          <div class="quote-mark">&ldquo;</div>
+          <p>This gym completely changed my mindset and physique. The environment pushes you to become stronger every single day.</p>
+          <div class="testimonial-author">
+            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Ryan Mitchell">
+            <div>
+              <h4>Ryan Mitchell</h4>
+              <span>Member Since 2022</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal-up" style="--d:0.2s">
+          <div class="quote-mark">&ldquo;</div>
+          <p>The trainers genuinely care about progress. I lost over 18kg and gained confidence I never had before joining.</p>
+          <div class="testimonial-author">
+            <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Emma Carter">
+            <div>
+              <h4>Emma Carter</h4>
+              <span>Transformation Client</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal-up" style="--d:0.3s">
+          <div class="quote-mark">&ldquo;</div>
+          <p>Premium equipment, elite atmosphere, and serious training culture. Easily the best gym I've ever trained at.</p>
+          <div class="testimonial-author">
+            <img src="https://randomuser.me/api/portraits/men/65.jpg" alt="Jason Reed">
+            <div>
+              <h4>Jason Reed</h4>
+              <span>Strength Athlete</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== GOOGLE REVIEWS ===================== -->
+  <section class="google-reviews section">
+    <div class="container">
+      <div class="section-header-center">
+        <div class="section-label reveal-up">GOOGLE REVIEWS</div>
+        <h2 class="section-title reveal-up" style="--d:0.1s">TRUSTED BY<br><em>THOUSANDS.</em></h2>
+      </div>
+      <div class="reviews-widget reveal-up" style="--d:0.2s">
+        <div class="elfsight-app-5505b200-9430-4928-9084-43195ca14be8" data-elfsight-app-lazy></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== INSTAGRAM ===================== -->
+  <section class="instagram-section section">
+    <div class="container">
+      <div class="section-header-center">
+        <div class="section-label reveal-up">FOLLOW OUR JOURNEY</div>
+        <h2 class="section-title reveal-up" style="--d:0.1s">INSTAGRAM<br><em>FEED.</em></h2>
+      </div>
+      <div class="instagram-widget reveal-up" style="--d:0.2s">
+        <div class="elfsight-app-4abeff63-4c5a-402b-83c2-1cca01b93628" data-elfsight-app-lazy></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== MARQUEE ===================== -->
+  <div class="marquee-section">
+    <div class="marquee-track">
+      <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=1974&auto=format&fit=crop" alt="">
+      <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=1974&auto=format&fit=crop" alt="">
+      <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?q=80&w=1974&auto=format&fit=crop" alt="">
+      <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?q=80&w=1974&auto=format&fit=crop" alt="">
+      <img src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?q=80&w=1974&auto=format&fit=crop" alt="">
+      <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=1974&auto=format&fit=crop" alt="">
+      <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=1974&auto=format&fit=crop" alt="">
+      <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?q=80&w=1974&auto=format&fit=crop" alt="">
+      <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?q=80&w=1974&auto=format&fit=crop" alt="">
+      <img src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?q=80&w=1974&auto=format&fit=crop" alt="">
+    </div>
+  </div>
+
+  <!-- ===================== FINAL CTA ===================== -->
+  <section id="contact" class="final-cta section">
+    <div class="cta-bg-img"></div>
+    <div class="cta-overlay-grad"></div>
+    <div class="container cta-content">
+      <div class="section-label reveal-up">START TODAY</div>
+      <h2 class="cta-heading reveal-up" style="--d:0.1s">
+        BECOME THE<br>STRONGEST<br><em>VERSION OF YOU.</em>
+      </h2>
+      <p class="body-text reveal-up" style="--d:0.25s">
+        Discipline builds confidence. Strength builds identity.<br>
+        Your transformation begins the moment you decide.
+      </p>
+      <div class="cta-actions reveal-up" style="--d:0.35s">
+        <a href="#membership" class="btn-primary">Start Membership</a>
+        <a href="https://wa.me/918899892331" class="btn-ghost" target="_blank">
+          <i class="fa-brands fa-whatsapp"></i> WhatsApp Us
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== LOCATION ===================== -->
+  <section class="location-section section">
+    <div class="container">
+      <div class="section-header-center">
+        <div class="section-label reveal-up">FIND US</div>
+        <h2 class="section-title reveal-up" style="--d:0.1s">VISIT OUR<br><em>LOCATION.</em></h2>
+      </div>
+      <div class="map-wrapper reveal-up" style="--d:0.2s">
+        <div class="map-frame">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3321.358255359153!2d75.01100407573884!3d33.64787797331194!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMzPCsDM4JzUyLjQiTiA3NcKwMDAnNDguOSJF!5e0!3m2!1sen!2sin!4v1779611434839!5m2!1sen!2sin"
+            width="600" height="450" style="border:0;" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+        <div class="location-card">
+          <div class="location-card-icon"><i class="fa-solid fa-location-dot"></i></div>
+          <h3>TITAN FORGE</h3>
+          <p>Main Road Kulgam, Kashmir</p>
+          <div class="location-detail"><i class="fa-solid fa-phone"></i> +91 88998 92331</div>
+          <div class="location-detail"><i class="fa-solid fa-envelope"></i> titangym@email.com</div>
+          <a href="https://maps.google.com" target="_blank" class="btn-primary" style="margin-top:1.5rem;display:inline-block">Get Directions</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="footer-glow"></div>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">TITAN<span>FORGE</span></div>
+          <p>Elite fitness environment focused on strength, transformation, and peak human performance.</p>
+          <div class="footer-socials">
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="https://wa.me/918899892331" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <a href="#home">Home</a>
+          <a href="#programs">Programs</a>
+          <a href="#trainers">Trainers</a>
+          <a href="#membership">Membership</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h4>Programs</h4>
+          <a href="#programs">Strength Training</a>
+          <a href="#programs">Fat Loss</a>
+          <a href="#programs">Personal Coaching</a>
+          <a href="#trainers">Meet Trainers</a>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <a href="tel:+918899892331">+91 88998 92331</a>
+          <a href="mailto:titangym@email.com">titangym@email.com</a>
+          <a href="#contact">Srinagar, Kashmir</a>
+          <a href="https://wa.me/918899892331">WhatsApp Chat</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Titan Forge. All Rights Reserved. Crafted with dedication.</p>
+        <p class="footer-tagline">FORGE YOUR LEGACY</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WHATSAPP BUTTON -->
+  <a href="https://wa.me/918899892331" class="whatsapp-fab" target="_blank" aria-label="WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <!-- CUSTOM CURSOR -->
+  <div class="cursor-ring" id="cursorRing"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+
+  <script src="script.js"></script>
+  <script src="https://elfsightcdn.com/platform.js" async></script>
+</body>
+</html>
